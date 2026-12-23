@@ -1,8 +1,8 @@
-# AndroidBook
+# AndroidSafeBook
 
 安卓系统 逆向 · 内核 · 运行时 —— 从入门到实战，按学习顺序重排的 Android 逆向全书。
 
-**在线阅读：https://darklinex.github.io/AndroidBook/**
+**在线阅读：https://darklinex.github.io/AndroidSafeBook/**
 
 ## 这一版有什么
 
